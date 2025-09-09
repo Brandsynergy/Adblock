@@ -1,0 +1,24 @@
+{
+  "name": "product-ad-mockup-generator",
+  "version": "1.0.0",
+  "description": "A web application for generating product advertisement mockups in various formats including billboards, newspapers, bus stops, and more",
+  "main": "index.html",
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "serve": "python3 -m http.server 8000"
+  },
+  "keywords": [
+    "mockup",
+    "advertisement",
+    "product",
+    "billboard",
+    "marketing",
+    "design",
+    "canvas",
+    "image-processing"
+  ],
+  "author": "Product Ad Mockup Generator",
+  "license": "MIT",
+  "devDependencies": {},
+  "dependencies": {}
+}
